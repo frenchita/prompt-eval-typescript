@@ -1,0 +1,8 @@
+[
+  {"id":"c1","input":"Me cobraron dos veces el mismo mes.","expected":"billing"},
+  {"id":"c2","input":"No me llega el código para iniciar sesión.","expected":"access"},
+  {"id":"c3","input":"Dónde veo el horario de atención?","expected":"other"},
+  {"id":"c4","input":"Cuándo se acredita la devolución en mi tarjeta?","expected":"billing"},
+  {"id":"c5","input":"Necesito cambiar el correo con el que inicio sesión.","expected":"access"},
+  {"id":"c6","input":"Quiero cancelar mi suscripción antes de que renueve.","expected":"other"}
+]

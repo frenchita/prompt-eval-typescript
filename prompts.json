@@ -1,0 +1,4 @@
+{
+  "A": "Clasificá el mensaje de soporte. Respondé solo billing (facturación), access (inicio de sesión) u other (resto).",
+  "B": "Clasificá el mensaje de soporte. Usá billing para cobros, facturas o reintegros; access para problemas de ingreso o cambios en datos usados para iniciar sesión; other para el resto, incluida una cancelación sin reclamo de cobro. Respondé solo billing, access u other, en minúsculas y sin explicación."
+}
